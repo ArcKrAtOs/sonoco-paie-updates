@@ -1,6 +1,6 @@
 {
-  "version": "1.2.1",
-  "buildNumber": 4,
-  "downloadUrl": "https://github.com/ArcKrAtOs/sonoco-paie/releases/download/v1.2.1-b4/sonoco-paie-v1.2.1.apk",
-  "notes": "نسخة 1.2.1: مفتاح توقيع دائم (Permanent Keystore) باش كل التحديثات الجاية تتثبت مباشرة فوق النسخة القديمة بلا أي خطأ وبلا مسح المعطيات."
+  "version": "1.2.2",
+  "buildNumber": 5,
+  "downloadUrl": "https://github.com/ArcKrAtOs/sonoco-paie/releases/download/v1.2.2-b5/sonoco-paie-v1.2.2.apk",
+  "notes": "نسخة 1.2.2: إصلاح مسح ورقة الأجرة (OCR) داخل نسخة Release + مفتاح توقيع دائم باش التحديثات الجاية تتثبت مباشرة فوق القديمة."
 }
