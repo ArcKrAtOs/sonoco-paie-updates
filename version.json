@@ -1,6 +1,6 @@
 {
-  "version": "1.2.4",
-  "buildNumber": 7,
-  "downloadUrl": "https://github.com/ArcKrAtOs/sonoco-paie/releases/download/v1.2.4-b7/sonoco-paie-v1.2.4.apk",
-  "notes": "نسخة 1.2.4: شريط نتيجة صافي الراتب المباشر + زر «عرض النتيجة» فتبويب المعطيات + إصلاح تحديث الخانات بعد مسح الورقة (OCR) + بناء أسرع."
+  "version": "1.3.0",
+  "buildNumber": 8,
+  "downloadUrl": "https://github.com/ArcKrAtOs/sonoco-paie/releases/download/v1.3.0-b8/sonoco-paie-v1.3.0.apk",
+  "notes": "نسخة 1.3.0: إصلاح قراءة الأرقام العربية/الفاصلة وحساب المجموع + زر «احسب واعرض» + خيار عدد ساعات الوردية المخصّص (Custom) مع خصم الخروج المبكر تلقائياً + ألوان واضحة لـ 4س و6س."
 }
