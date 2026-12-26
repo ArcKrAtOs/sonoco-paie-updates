@@ -1,0 +1,6 @@
+{
+  "version": "1.2.0",
+  "buildNumber": 3,
+  "downloadUrl": "https://github.com/ArcKrAtOs/sonoco-paie/releases/download/v1.2.0-b3/sonoco-paie-v1.2.0.apk",
+  "notes": "نسخة 1.2.0: قاعدة CIMR التلقائية حسب العمر (>50 سنة = 8%، ≤50 = 6%) + خيارات 4س و 6س في أيام العمل + تحميل APK مباشر (بدون zip) + تنبيه التحديثات وسط التطبيق."
+}
