@@ -1,6 +1,6 @@
 {
-  "version": "1.2.3",
-  "buildNumber": 6,
-  "downloadUrl": "https://github.com/ArcKrAtOs/sonoco-paie/releases/download/v1.2.3-b6/sonoco-paie-v1.2.3.apk",
-  "notes": "نسخة 1.2.3: إضافة ملف App Bundle (.aab) جاهز للرفع المباشر على Google Play Console (Internal Testing) + دليل النشر + APK مباشر موقّع."
+  "version": "1.2.4",
+  "buildNumber": 7,
+  "downloadUrl": "https://github.com/ArcKrAtOs/sonoco-paie/releases/download/v1.2.4-b7/sonoco-paie-v1.2.4.apk",
+  "notes": "نسخة 1.2.4: شريط نتيجة صافي الراتب المباشر + زر «عرض النتيجة» فتبويب المعطيات + إصلاح تحديث الخانات بعد مسح الورقة (OCR) + بناء أسرع."
 }
