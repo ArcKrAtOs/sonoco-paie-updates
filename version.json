@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "buildNumber": 8,
-  "downloadUrl": "https://github.com/ArcKrAtOs/sonoco-paie/releases/download/v1.3.0-b8/sonoco-paie-v1.3.0.apk",
-  "notes": "نسخة 1.3.0: إصلاح قراءة الأرقام العربية/الفاصلة وحساب المجموع + زر «احسب واعرض» + خيار عدد ساعات الوردية المخصّص (Custom) مع خصم الخروج المبكر تلقائياً + ألوان واضحة لـ 4س و6س."
+  "version": "1.3.1",
+  "buildNumber": 9,
+  "downloadUrl": "https://github.com/ArcKrAtOs/sonoco-paie/releases/download/v1.3.1-b9/sonoco-paie-v1.3.1.apk",
+  "notes": "نسخة 1.3.1: إصلاح جذري لعكس الأرقام في الواجهة العربية (RTL BiDi) لتظهر صحيحة مثل 14,789.19 DH و -6,671.55 DH + مؤشر مجموع ساعات الورديات."
 }
