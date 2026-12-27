@@ -1,6 +1,6 @@
 {
-  "version": "1.5.2",
-  "buildNumber": 14,
-  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v1.5.2.apk",
-  "notes": "تصحيح قواعد حساب الاقتطاعات: CNSS = min(Brut + النقل الخاضع، 6000)، AMO = Brut + النقل الخاضع، MCMA = Brut - (التقني + السلامة)، CIMR = Brut. إعادة بناء قارئ الصور (OCR) بتجميع السطور أفقياً مع خانة لمراجعة النص المقروء."
+  "version": "1.5.4",
+  "buildNumber": 16,
+  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v1.5.4.apk",
+  "notes": "إدخال البريم التقني (250) والسلامة (154) والسكن (205) في Brut و IR (154 و 250 خارجان فقط من MCMA). إضافة خانة عطلة بدون أجر (Code 17) وخانة استرجاع قرض على الراتب (Code 922)."
 }
