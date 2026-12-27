@@ -1,6 +1,6 @@
 {
-  "version": "1.5.1",
-  "buildNumber": 13,
-  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v1.5.1.apk",
-  "notes": "نسخة 1.5.1: تعويض النقل (500 DH معفاة + 250 DH خاضعة تلقائياً لـ AMO والمصاريف المهنية و IR) + إعفاء منحة السلامة (154) والسكن (205) والبريم التقني (250) من الضريبة (IR)."
+  "version": "1.5.2",
+  "buildNumber": 14,
+  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v1.5.2.apk",
+  "notes": "تصحيح قواعد حساب الاقتطاعات: CNSS = min(Brut + النقل الخاضع، 6000)، AMO = Brut + النقل الخاضع، MCMA = Brut - (التقني + السلامة)، CIMR = Brut. إعادة بناء قارئ الصور (OCR) بتجميع السطور أفقياً مع خانة لمراجعة النص المقروء."
 }
