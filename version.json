@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
-  "buildNumber": 11,
-  "downloadUrl": "https://github.com/ArcKrAtOs/sonoco-paie/releases/download/v1.4.1-b11/sonoco-paie-v1.4.1.apk",
-  "notes": "نسخة 1.4.1: إضافة خيارَي «عطلة» (خالص بلا قفة) و «ADD» (خالص مع 40 DH قفة) + إصلاح عرض نسبة CIMR (6% / 8%) فالرئيسية وتحديثها تلقائياً مع تاريخ الازدياد + إصلاح أسماء خانات محرر اليوم."
+  "version": "1.5.0",
+  "buildNumber": 12,
+  "downloadUrl": "https://github.com/ArcKrAtOs/sonoco-paie-updates/releases/download/v1.5.0-b12/sonoco-paie-v1.5.0.apk",
+  "notes": "نسخة 1.5.0: تحميل وتثبيت التحديثات مباشرة داخل التطبيق مع شريط التقدم (بلا ما تخرج لمتصفح أو موقع GitHub)."
 }
