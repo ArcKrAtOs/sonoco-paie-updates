@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
   "buildNumber": 12,
-  "downloadUrl": "https://github.com/ArcKrAtOs/sonoco-paie-updates/releases/download/v1.5.0-b12/sonoco-paie-v1.5.0.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v1.5.0.apk",
   "notes": "نسخة 1.5.0: تحميل وتثبيت التحديثات مباشرة داخل التطبيق مع شريط التقدم (بلا ما تخرج لمتصفح أو موقع GitHub)."
 }
