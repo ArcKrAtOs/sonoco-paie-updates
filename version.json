@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "buildNumber": 12,
-  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v1.5.0.apk",
-  "notes": "نسخة 1.5.0: تحميل وتثبيت التحديثات مباشرة داخل التطبيق مع شريط التقدم (بلا ما تخرج لمتصفح أو موقع GitHub)."
+  "version": "1.5.1",
+  "buildNumber": 13,
+  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v1.5.1.apk",
+  "notes": "نسخة 1.5.1: تعويض النقل (500 DH معفاة + 250 DH خاضعة تلقائياً لـ AMO والمصاريف المهنية و IR) + إعفاء منحة السلامة (154) والسكن (205) والبريم التقني (250) من الضريبة (IR)."
 }
