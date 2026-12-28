@@ -1,6 +1,6 @@
 {
-  "version": "1.5.5",
-  "buildNumber": 17,
-  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v1.5.5.apk",
-  "notes": "إضافة جميع الأكواد الـ 17 السنوية (منح الأعياد والإنتاجية والدخول المدرسي والعطلة ورمضان، التذكيرات والغياب المتنوع 11، تذكيرات القفة والنقل المعفاة 469/502، وتسبيقات 892/970) مع تحديث خصم شريحة IR فوق 15,000 د إلى 2033.33."
+  "version": "2.0.0",
+  "buildNumber": 19,
+  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v2.0.0.apk",
+  "notes": "النسخة 2.0 الكبرى: تصميم عصري جديد بلمسة Fintech و Google Material 3 Expressive، لوغو جديد للتطبيق، بطاقة صافي الأجر بأشرطة نسب مرئية، واختيار ساعات RTT (Code 45) يدوياً."
 }
