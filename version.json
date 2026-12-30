@@ -1,6 +1,6 @@
 {
-  "version": "2.0.1",
-  "buildNumber": 20,
-  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v2.0.1.apk",
-  "notes": "إضافة خيارَي 5 ساعات و 7 ساعات في خانة الساعات (مع قفة 40 DH)، وإزالة القفة عند اختيار «مخصّص (يدوي)» للخروج المبكر."
+  "version": "3.0.0",
+  "buildNumber": 21,
+  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v3.0.0.apk",
+  "notes": "تصميم جديد كامل للوضع الفاتح والداكن، خط Cairo أوضح، شريط تنقل عائم، وبطاقة جديدة لصافي الأجر. الحسابات والمعطيات المحفوظة ما تبدلو فيها والو."
 }
