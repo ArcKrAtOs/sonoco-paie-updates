@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "buildNumber": 19,
-  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v2.0.0.apk",
-  "notes": "النسخة 2.0 الكبرى: تصميم عصري جديد بلمسة Fintech و Google Material 3 Expressive، لوغو جديد للتطبيق، بطاقة صافي الأجر بأشرطة نسب مرئية، واختيار ساعات RTT (Code 45) يدوياً."
+  "version": "2.0.1",
+  "buildNumber": 20,
+  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v2.0.1.apk",
+  "notes": "إضافة خيارَي 5 ساعات و 7 ساعات في خانة الساعات (مع قفة 40 DH)، وإزالة القفة عند اختيار «مخصّص (يدوي)» للخروج المبكر."
 }
