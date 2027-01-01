@@ -1,7 +1,7 @@
 {
-  "version": "3.0.2",
-  "buildNumber": 23,
-  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v3.0.2.apk",
-  "sha256": "965ce45a408619c1857353894e9db885816a4e313a93caa7948abba8152c506b",
-  "notes": "تحقق من ملف التحديث قبل تثبيته لحماية تطبيقك، وإصلاح الفراغ الزايد فشريط التنقل السفلي."
+  "version": "3.0.3",
+  "buildNumber": 24,
+  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v3.0.3.apk",
+  "sha256": "992040cb1a96d314491d5fc07ecca233ee36e768630b61debe104b8d4b29c294",
+  "notes": "إصلاح مسح ورقة الأجرة: عدد الأشخاص في الكفالة ولا كيتقرا صحيح."
 }
