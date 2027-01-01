@@ -1,6 +1,6 @@
 {
-  "version": "3.0.0",
-  "buildNumber": 21,
-  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v3.0.0.apk",
-  "notes": "تصميم جديد كامل للوضع الفاتح والداكن، خط Cairo أوضح، شريط تنقل عائم، وبطاقة جديدة لصافي الأجر. الحسابات والمعطيات المحفوظة ما تبدلو فيها والو."
+  "version": "3.0.1",
+  "buildNumber": 22,
+  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v3.0.1.apk",
+  "notes": "تقوية قفل PIN: انتظار من بعد 5 محاولات غالطة، حفظ الرمز بطريقة أقوى (الرمز ديالك ما كيتبدلش)، وشاشة القفل كتغطي حتى النوافذ المحلولة."
 }
