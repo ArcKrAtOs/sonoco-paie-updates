@@ -1,6 +1,7 @@
 {
-  "version": "3.0.1",
-  "buildNumber": 22,
-  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v3.0.1.apk",
-  "notes": "تقوية قفل PIN: انتظار من بعد 5 محاولات غالطة، حفظ الرمز بطريقة أقوى (الرمز ديالك ما كيتبدلش)، وشاشة القفل كتغطي حتى النوافذ المحلولة."
+  "version": "3.0.2",
+  "buildNumber": 23,
+  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v3.0.2.apk",
+  "sha256": "965ce45a408619c1857353894e9db885816a4e313a93caa7948abba8152c506b",
+  "notes": "تحقق من ملف التحديث قبل تثبيته لحماية تطبيقك، وإصلاح الفراغ الزايد فشريط التنقل السفلي."
 }
