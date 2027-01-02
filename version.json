@@ -1,7 +1,7 @@
 {
-  "version": "3.0.3",
-  "buildNumber": 24,
-  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v3.0.3.apk",
-  "sha256": "992040cb1a96d314491d5fc07ecca233ee36e768630b61debe104b8d4b29c294",
-  "notes": "إصلاح مسح ورقة الأجرة: عدد الأشخاص في الكفالة ولا كيتقرا صحيح."
+  "version": "3.0.4",
+  "buildNumber": 25,
+  "downloadUrl": "https://raw.githubusercontent.com/ArcKrAtOs/sonoco-paie-updates/releases/sonoco-paie-v3.0.4.apk",
+  "sha256": "e4add4792617454168f0d6e791e7438d5a784fa02c95c9eb13a1997861485426",
+  "notes": "إدخال العطلة السنوية (Code 15 — Supplém. Congès Régulier) في حساب منحة الأقدمية (Code 100 — Prime d'Ancienneté)، وإظهار شارة أيام وساعات العطلة في صفحة الساعات (بدون قفة)."
 }
